@@ -43,7 +43,7 @@
 | **창업경진대회 우수상** (ARCHICHECK) | 세종대학교 | 2026.01 |
 
 ## Certificates
-정보처리기사 · SQLD · 네트워크관리사 2급
+정보처리기사 · SQLD · 네트워크관리사 2급 · 워드프로세서 1급
 
 ## Stats
 <div align="center">
